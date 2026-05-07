@@ -1,0 +1,594 @@
+[
+  {
+    "id": "length_km_miles",
+    "category": "Length",
+    "from": "km",
+    "to": "miles",
+    "factor": 0.621371
+  },
+  {
+    "id": "length_miles_km",
+    "category": "Length",
+    "from": "miles",
+    "to": "km",
+    "factor": 1.60934
+  },
+  {
+    "id": "length_meter_cm",
+    "category": "Length",
+    "from": "meter",
+    "to": "cm",
+    "factor": 100
+  },
+  {
+    "id": "length_cm_meter",
+    "category": "Length",
+    "from": "cm",
+    "to": "meter",
+    "factor": 0.01
+  },
+  {
+    "id": "length_inch_cm",
+    "category": "Length",
+    "from": "inch",
+    "to": "cm",
+    "factor": 2.54
+  },
+  {
+    "id": "length_cm_inch",
+    "category": "Length",
+    "from": "cm",
+    "to": "inch",
+    "factor": 0.393701
+  },
+  {
+    "id": "length_meter_foot",
+    "category": "Length",
+    "from": "meter",
+    "to": "foot",
+    "factor": 3.28084
+  },
+  {
+    "id": "length_foot_meter",
+    "category": "Length",
+    "from": "foot",
+    "to": "meter",
+    "factor": 0.3048
+  },
+  {
+    "id": "length_km_meter",
+    "category": "Length",
+    "from": "km",
+    "to": "meter",
+    "factor": 1000
+  },
+  {
+    "id": "length_meter_km",
+    "category": "Length",
+    "from": "meter",
+    "to": "km",
+    "factor": 0.001
+  },
+  {
+    "id": "weight_kg_gram",
+    "category": "Weight",
+    "from": "kg",
+    "to": "grams",
+    "factor": 1000
+  },
+  {
+    "id": "weight_gram_kg",
+    "category": "Weight",
+    "from": "grams",
+    "to": "kg",
+    "factor": 0.001
+  },
+  {
+    "id": "weight_kg_pound",
+    "category": "Weight",
+    "from": "kg",
+    "to": "pounds",
+    "factor": 2.20462
+  },
+  {
+    "id": "weight_pound_kg",
+    "category": "Weight",
+    "from": "pounds",
+    "to": "kg",
+    "factor": 0.453592
+  },
+  {
+    "id": "weight_gram_mg",
+    "category": "Weight",
+    "from": "grams",
+    "to": "mg",
+    "factor": 1000
+  },
+  {
+    "id": "weight_mg_gram",
+    "category": "Weight",
+    "from": "mg",
+    "to": "grams",
+    "factor": 0.001
+  },
+  {
+    "id": "weight_ounce_gram",
+    "category": "Weight",
+    "from": "ounce",
+    "to": "grams",
+    "factor": 28.3495
+  },
+  {
+    "id": "weight_gram_ounce",
+    "category": "Weight",
+    "from": "grams",
+    "to": "ounce",
+    "factor": 0.035274
+  },
+  {
+    "id": "weight_ton_kg",
+    "category": "Weight",
+    "from": "ton",
+    "to": "kg",
+    "factor": 1000
+  },
+  {
+    "id": "weight_kg_ton",
+    "category": "Weight",
+    "from": "kg",
+    "to": "ton",
+    "factor": 0.001
+  },
+  {
+    "id": "volume_liter_ml",
+    "category": "Volume",
+    "from": "liters",
+    "to": "ml",
+    "factor": 1000
+  },
+  {
+    "id": "volume_ml_liter",
+    "category": "Volume",
+    "from": "ml",
+    "to": "liters",
+    "factor": 0.001
+  },
+  {
+    "id": "volume_gallon_liter",
+    "category": "Volume",
+    "from": "gallon",
+    "to": "liters",
+    "factor": 3.78541
+  },
+  {
+    "id": "volume_liter_gallon",
+    "category": "Volume",
+    "from": "liters",
+    "to": "gallon",
+    "factor": 0.264172
+  },
+  {
+    "id": "volume_cup_ml",
+    "category": "Volume",
+    "from": "cup",
+    "to": "ml",
+    "factor": 236.588
+  },
+  {
+    "id": "volume_ml_cup",
+    "category": "Volume",
+    "from": "ml",
+    "to": "cup",
+    "factor": 0.00422675
+  },
+  {
+    "id": "volume_tbsp_ml",
+    "category": "Volume",
+    "from": "tbsp",
+    "to": "ml",
+    "factor": 14.7868
+  },
+  {
+    "id": "volume_ml_tbsp",
+    "category": "Volume",
+    "from": "ml",
+    "to": "tbsp",
+    "factor": 0.067628
+  },
+  {
+    "id": "volume_tsp_ml",
+    "category": "Volume",
+    "from": "tsp",
+    "to": "ml",
+    "factor": 4.92892
+  },
+  {
+    "id": "volume_ml_tsp",
+    "category": "Volume",
+    "from": "ml",
+    "to": "tsp",
+    "factor": 0.202884
+  },
+  {
+    "id": "temperature_celsius_fahrenheit",
+    "category": "Temperature",
+    "from": "celsius",
+    "to": "fahrenheit",
+    "factor": null,
+    "formula": "(c * 9/5) + 32"
+  },
+  {
+    "id": "temperature_fahrenheit_celsius",
+    "category": "Temperature",
+    "from": "fahrenheit",
+    "to": "celsius",
+    "factor": null,
+    "formula": "(f - 32) * 5/9"
+  },
+  {
+    "id": "temperature_celsius_kelvin",
+    "category": "Temperature",
+    "from": "celsius",
+    "to": "kelvin",
+    "factor": null,
+    "formula": "c + 273.15"
+  },
+  {
+    "id": "temperature_kelvin_celsius",
+    "category": "Temperature",
+    "from": "kelvin",
+    "to": "celsius",
+    "factor": null,
+    "formula": "k - 273.15"
+  },
+  {
+    "id": "area_sqkm_sqmeter",
+    "category": "Area",
+    "from": "sq km",
+    "to": "sq meter",
+    "factor": 1000000
+  },
+  {
+    "id": "area_sqmeter_sqkm",
+    "category": "Area",
+    "from": "sq meter",
+    "to": "sq km",
+    "factor": 0.000001
+  },
+  {
+    "id": "area_hectare_sqmeter",
+    "category": "Area",
+    "from": "hectare",
+    "to": "sq meter",
+    "factor": 10000
+  },
+  {
+    "id": "area_sqmeter_hectare",
+    "category": "Area",
+    "from": "sq meter",
+    "to": "hectare",
+    "factor": 0.0001
+  },
+  {
+    "id": "area_acre_sqmeter",
+    "category": "Area",
+    "from": "acre",
+    "to": "sq meter",
+    "factor": 4046.86
+  },
+  {
+    "id": "area_sqmeter_acre",
+    "category": "Area",
+    "from": "sq meter",
+    "to": "acre",
+    "factor": 0.000247105
+  },
+  {
+    "id": "speed_kmh_mps",
+    "category": "Speed",
+    "from": "km/h",
+    "to": "m/s",
+    "factor": 0.277778
+  },
+  {
+    "id": "speed_mps_kmh",
+    "category": "Speed",
+    "from": "m/s",
+    "to": "km/h",
+    "factor": 3.6
+  },
+  {
+    "id": "speed_mph_kmh",
+    "category": "Speed",
+    "from": "mph",
+    "to": "km/h",
+    "factor": 1.60934
+  },
+  {
+    "id": "speed_kmh_mph",
+    "category": "Speed",
+    "from": "km/h",
+    "to": "mph",
+    "factor": 0.621371
+  },
+  {
+    "id": "speed_knot_kmh",
+    "category": "Speed",
+    "from": "knot",
+    "to": "km/h",
+    "factor": 1.852
+  },
+  {
+    "id": "speed_kmh_knot",
+    "category": "Speed",
+    "from": "km/h",
+    "to": "knot",
+    "factor": 0.539957
+  },
+  {
+    "id": "energy_joule_calorie",
+    "category": "Energy",
+    "from": "joule",
+    "to": "calorie",
+    "factor": 0.239006
+  },
+  {
+    "id": "energy_calorie_joule",
+    "category": "Energy",
+    "from": "calorie",
+    "to": "joule",
+    "factor": 4.184
+  },
+  {
+    "id": "energy_kwh_joule",
+    "category": "Energy",
+    "from": "kwh",
+    "to": "joule",
+    "factor": 3600000
+  },
+  {
+    "id": "energy_joule_kwh",
+    "category": "Energy",
+    "from": "joule",
+    "to": "kwh",
+    "factor": 0.000000277778
+  },
+  {
+    "id": "pressure_pa_bar",
+    "category": "Pressure",
+    "from": "pascal",
+    "to": "bar",
+    "factor": 0.00001
+  },
+  {
+    "id": "pressure_bar_pa",
+    "category": "Pressure",
+    "from": "bar",
+    "to": "pascal",
+    "factor": 100000
+  },
+  {
+    "id": "pressure_psi_bar",
+    "category": "Pressure",
+    "from": "psi",
+    "to": "bar",
+    "factor": 0.0689476
+  },
+  {
+    "id": "pressure_bar_psi",
+    "category": "Pressure",
+    "from": "bar",
+    "to": "psi",
+    "factor": 14.5038
+  },
+  {
+    "id": "pressure_atm_pascal",
+    "category": "Pressure",
+    "from": "atm",
+    "to": "pascal",
+    "factor": 101325
+  },
+  {
+    "id": "pressure_pascal_atm",
+    "category": "Pressure",
+    "from": "pascal",
+    "to": "atm",
+    "factor": 0.00000986923
+  },
+  {
+    "id": "time_hour_minute",
+    "category": "Time",
+    "from": "hour",
+    "to": "minute",
+    "factor": 60
+  },
+  {
+    "id": "time_minute_hour",
+    "category": "Time",
+    "from": "minute",
+    "to": "hour",
+    "factor": 0.0166667
+  },
+  {
+    "id": "time_minute_second",
+    "category": "Time",
+    "from": "minute",
+    "to": "second",
+    "factor": 60
+  },
+  {
+    "id": "time_second_minute",
+    "category": "Time",
+    "from": "second",
+    "to": "minute",
+    "factor": 0.0166667
+  },
+  {
+    "id": "time_day_hour",
+    "category": "Time",
+    "from": "day",
+    "to": "hour",
+    "factor": 24
+  },
+  {
+    "id": "time_hour_day",
+    "category": "Time",
+    "from": "hour",
+    "to": "day",
+    "factor": 0.0416667
+  },
+  {
+    "id": "length_inch_inch",
+    "category": "Length",
+    "from": "foot",
+    "to": "inch",
+    "factor": 12
+  },
+  {
+    "id": "length_inch_foot",
+    "category": "Length",
+    "from": "inch",
+    "to": "foot",
+    "factor": 0.0833333
+  },
+  {
+    "id": "weight_stone_kg",
+    "category": "Weight",
+    "from": "stone",
+    "to": "kg",
+    "factor": 6.35029
+  },
+  {
+    "id": "weight_kg_stone",
+    "category": "Weight",
+    "from": "kg",
+    "to": "stone",
+    "factor": 0.157473
+  },
+  {
+    "id": "volume_pint_ml",
+    "category": "Volume",
+    "from": "pint",
+    "to": "ml",
+    "factor": 473.176
+  },
+  {
+    "id": "volume_ml_pint",
+    "category": "Volume",
+    "from": "ml",
+    "to": "pint",
+    "factor": 0.00211338
+  },
+  {
+    "id": "volume_fluid_oz_ml",
+    "category": "Volume",
+    "from": "fl oz",
+    "to": "ml",
+    "factor": 29.5735
+  },
+  {
+    "id": "volume_ml_fluid_oz",
+    "category": "Volume",
+    "from": "ml",
+    "to": "fl oz",
+    "factor": 0.033814
+  },
+  {
+    "id": "length_yard_meter",
+    "category": "Length",
+    "from": "yard",
+    "to": "meter",
+    "factor": 0.9144
+  },
+  {
+    "id": "length_meter_yard",
+    "category": "Length",
+    "from": "meter",
+    "to": "yard",
+    "factor": 1.09361
+  },
+  {
+    "id": "length_mile_meter",
+    "category": "Length",
+    "from": "mile",
+    "to": "meter",
+    "factor": 1609.34
+  },
+  {
+    "id": "length_meter_mile",
+    "category": "Length",
+    "from": "meter",
+    "to": "mile",
+    "factor": 0.000621371
+  },
+  {
+    "id": "length_mm_cm",
+    "category": "Length",
+    "from": "mm",
+    "to": "cm",
+    "factor": 0.1
+  },
+  {
+    "id": "length_cm_mm",
+    "category": "Length",
+    "from": "cm",
+    "to": "mm",
+    "factor": 10
+  },
+  {
+    "id": "length_mile_km",
+    "category": "Length",
+    "from": "mile",
+    "to": "km",
+    "factor": 1.60934
+  },
+  {
+    "id": "length_km_mile",
+    "category": "Length",
+    "from": "km",
+    "to": "mile",
+    "factor": 0.621371
+  },
+  {
+    "id": "weight_pound_gram",
+    "category": "Weight",
+    "from": "pounds",
+    "to": "grams",
+    "factor": 453.592
+  },
+  {
+    "id": "weight_gram_pound",
+    "category": "Weight",
+    "from": "grams",
+    "to": "pounds",
+    "factor": 0.00220462
+  },
+  {
+    "id": "volume_barrel_liter",
+    "category": "Volume",
+    "from": "barrel",
+    "to": "liters",
+    "factor": 158.987
+  },
+  {
+    "id": "volume_liter_barrel",
+    "category": "Volume",
+    "from": "liters",
+    "to": "barrel",
+    "factor": 0.00628981
+  },
+  {
+    "id": "length_nautical_mile_km",
+    "category": "Length",
+    "from": "nautical mile",
+    "to": "km",
+    "factor": 1.852
+  },
+  {
+    "id": "length_km_nautical_mile",
+    "category": "Length",
+    "from": "km",
+    "to": "nautical mile",
+    "factor": 0.539957
+  }
+]
